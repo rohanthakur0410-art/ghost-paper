@@ -6,10 +6,6 @@ of five trustees release, and traced back to the centre if they leak.
 
 The whole trick: **the paper never travels on exam morning. Only a code does.**
 
-That is `python demo.py` running end to end:
-
-![demo](demo.png)
-
 ## What's in here
 
 | File | What it does |
